@@ -1,0 +1,6 @@
+{
+    "name": "Test",
+    "description": "Example module used to verify module route loading and lifecycle commands.",
+    "enabled": true,
+    "version": "1.0.0"
+}
